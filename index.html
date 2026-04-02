@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On The Map - Travel Collection of Londonish Libraries </title>
+  <!-- Tailwind v4 entry -->
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <script type="module" crossorigin src="/o-digital-library-onthemap/assets/index-DP6uQqVQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/o-digital-library-onthemap/assets/index-D0xjMMC0.css">
+</head>
+
+<body class="antialiased min-h-screen flex flex-col">
+
+  <!-- SECTION: NAVIGATION (id: "section-nav") #forbrigidfind - top navigation labels-->
+  <nav id="section-nav"
+    class="sticky top-0 w-full bg-prussian py-4 px-8 flex justify-between items-center z-50 shadow-xl border-b border-cerulean/10">
+    <div class="flex items-baseline gap-4">
+      <h1 class="text-xl font-serif text-white leading-none tracking-wide">
+        <a href="#" class="flex items-center gap-2.5 group transition-all hover:scale-[1.02] active:scale-95">
+          <svg class="w-5 h-5 text-cerulean group-hover:text-white transition-colors duration-300" fill="none"
+            stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+              d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+            </path>
+          </svg>
+          <span class="group-hover:text-cerulean transition-colors duration-300">On The Map</span>
+        </a>
+      </h1>
+      <p class="text-[9px] font-sans font-medium text-cerulean/60 uppercase tracking-[0.3em]"> Londonish Libraries
+      </p>
+    </div>
+
+    <!-- Header Search Bar -->
+    <div class="header-search-container">
+      <div class="header-search-inner">
+        <input title="[mock search bar]" type="text" placeholder="Search the full 'On The Map' Collection"
+          class="header-search-input">
+        <svg class="header-search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hidden md:flex gap-4 text-[10px] font-sans font-medium uppercase tracking-widest items-center">
+      <a href="#events"
+        class="text-white hover:bg-cerulean hover:text-prussian px-3 py-1.5 rounded-sm transition-all flex items-center gap-2">
+        <svg class="w-4 h-4 shrink-0 fill-none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5">
+          </path>
+        </svg>
+        <span>Events</span>
+      </a>
+      <button id="open-lists"
+        class="text-white hover:bg-cerulean hover:text-prussian px-3 py-1.5 rounded-sm transition-all font-bold cursor-pointer flex items-center gap-2 uppercase">
+        <svg class="w-4 h-4 shrink-0 fill-none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.54 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z">
+          </path>
+        </svg>
+        <span>Your List</span>
+      </button>
+      <a title="[mock link to About page]" href="#"
+        class="text-white hover:bg-cerulean hover:text-prussian px-3 py-1.5 rounded-sm transition-all">About</a>
+      <a title="[mock link to Help page]" href="#"
+        class="text-white hover:bg-cerulean hover:text-prussian px-3 py-1.5 rounded-sm transition-all">Help</a>
+    </div>
+  </nav>
+
+  <!-- SECTION: HERO & PORTAL (id: "section-hero") -->
+  <header id="section-hero" class="w-full max-w-6xl mx-auto px-6 py-6">
+    <!-- Portal Window -->
+    <div class="w-full h-[400px] portal-frame bg-offwhite">
+      <img src="/o-digital-library-onthemap/assets/blueyonder-D_hafnwO.png" alt="Watercolor Map"
+        class="w-full h-full object-cover opacity-90 mix-blend-multiply">
+
+      <!-- Hero Overlay Content -->
+      <div class="absolute inset-0 flex items-center justify-center bg-prussian/5">
+        <!-- Brand Logo Card (Centrally Focused) -->
+        <div class="bg-white/60 px-10 py-6 text-center rounded-sm backdrop-blur-md shadow-2xl border border-white/40">
+          <h2 class="text-4xl md:text-5xl font-serif text-prussian mb-2">On The Map</h2>
+          <p class="text-[12px] font-sans font-semibold text-prussian/80 tracking-widest uppercase">Travel
+            Collection<br> of the Londonish Libraries Group
+          </p>
+        </div>
+
+        <!-- Navigation Sidebar (Tucked into the far left corner) -->
+        <div class="absolute left-4 bottom-4 flex flex-col gap-2">
+          <a href="#browse"
+            class="w-56 bg-prussian/85 text-white px-5 py-2 rounded-sm text-[8.5px] font-bold uppercase tracking-[0.2em] transition-all hover:bg-white hover:text-prussian shadow-xl border border-white/5 text-center">Browse
+            The Collection</a>
+          <a href="#videos"
+            class="w-56 bg-prussian/85 text-white px-5 py-2 rounded-sm text-[8.5px] font-bold uppercase tracking-[0.2em] transition-all hover:bg-white hover:text-prussian shadow-xl border border-white/5 text-center">Watch
+            A Travel Video</a>
+          <a href="#events"
+            class="w-56 bg-prussian/85 text-white px-5 py-2 rounded-sm text-[8.5px] font-bold uppercase tracking-[0.2em] transition-all hover:bg-white hover:text-prussian shadow-xl border border-white/5 text-center">Join
+            An Event</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION: WELCOME (id: "section-welcome") -->
+    <div id="section-welcome"
+      class="mt-4 max-w-6xl mx-auto bg-white/20 backdrop-blur-3xl px-16 py-6 border border-white/20 shadow-2xl rounded-sm select-none">
+      <p class="text-sm font-serif text-prussian leading-relaxed text-center">
+        This <b><i>collaborative library collection</i></b> brings together travel non&#8209;fiction, primary sources,
+        and 'armchair
+        travel' fiction &#8212; <BR> so you can <b><i>explore by destination</i></b>. Your London libraries have
+        organised the
+        collection both from their catalogue<BR> and from their curated selection of Open Access and other
+        e&#8209;resources.
+      </p>
+    </div>
+  </header>
+
+  <div class="w-full h-px bg-cerulean"></div>
+
+  <!-- SECTION: THE CURATED SCROLL / BROWSE THE COLLECTION (id: "browse") -->
+  <main id="browse" class="w-full py-16 flex-grow bg-offwhite">
+    <div class="max-w-6xl mx-auto px-6 mb-10">
+      <h3 class="text-3xl font-serif text-prussian">Browse The Collection</h3>
+      <p class="section-intro">Explore a selection of books, primary sources from the archives, and Open Access
+        e&#8209;resources. <br> Check back each month for another new selection to browse!</p>
+    </div>
+
+    <!-- Compact Dynamic Filters Bar -->
+    <div id="curated-filters-bar" class="max-w-6xl mx-auto px-6 mb-12 relative">
+      <div
+        class="bg-white border border-gray-100 p-4 rounded-sm flex flex-wrap items-center justify-center gap-4 shadow-sm">
+
+        <div class="flex items-center gap-2">
+          <span class="text-[9px] uppercase font-bold tracking-[0.2em] text-prussian/40">Filters:</span>
+        </div>
+
+        <!-- Genre Dropdown -->
+        <div class="relative custom-dropdown" id="dropdown-genre">
+          <button class="passport-select border-sage-accent" onclick="toggleDropdown('genre')">
+            <span class="label bg-sage-accent">Genre:</span>
+            <span class="value" id="current-genre">All Genres</span>
+            <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="passport-dropdown-menu" id="menu-genre">
+            <div class="dropdown-search-container">
+              <input type="text" placeholder="Search genres..." class="dropdown-search"
+                oninput="onDropdownSearch('genre', this.value)" onclick="event.stopPropagation()">
+            </div>
+            <div id="scroll-filter-genre"></div>
+          </div>
+        </div>
+
+        <!-- Place Dropdown -->
+        <div class="relative custom-dropdown" id="dropdown-location">
+          <button class="passport-select border-ochre-accent" onclick="toggleDropdown('location')">
+            <span class="label bg-ochre-accent">Place:</span>
+            <span class="value" id="current-location">All Places</span>
+            <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="passport-dropdown-menu" id="menu-location">
+            <div class="dropdown-search-container">
+              <input type="text" placeholder="Search places..." class="dropdown-search"
+                oninput="onDropdownSearch('location', this.value)" onclick="event.stopPropagation()">
+            </div>
+            <div id="scroll-filter-location"></div>
+          </div>
+        </div>
+
+        <!-- Time/Era Dropdown -->
+        <div class="relative custom-dropdown" id="dropdown-era">
+          <button class="passport-select border-bronze-accent" onclick="toggleDropdown('era')">
+            <span class="label bg-bronze-accent">Time/Era:</span>
+            <span class="value" id="current-era">All Eras</span>
+            <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="passport-dropdown-menu" id="menu-era">
+            <div class="dropdown-search-container">
+              <input type="text" placeholder="Search eras..." class="dropdown-search"
+                oninput="onDropdownSearch('era', this.value)" onclick="event.stopPropagation()">
+            </div>
+            <div id="scroll-filter-era"></div>
+          </div>
+        </div>
+
+        <!-- Tags Dropdown -->
+        <div class="relative custom-dropdown" id="dropdown-tags">
+          <button class="passport-select border-dusk-accent" onclick="toggleDropdown('tags')">
+            <span class="label bg-dusk-accent">Tags:</span>
+            <span class="value" id="current-tags">All Tags</span>
+            <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="passport-dropdown-menu" id="menu-tags">
+            <div class="dropdown-search-container">
+              <input type="text" placeholder="Search tags..." class="dropdown-search"
+                oninput="onDropdownSearch('tags', this.value)" onclick="event.stopPropagation()">
+            </div>
+            <div id="scroll-filter-tags"></div>
+          </div>
+        </div>
+        <button onclick="clearAllFilters()"
+          class="ml-4 text-[10px] uppercase font-bold tracking-[0.2em] text-prussian/30 hover:text-red-500 transition-colors">Clear
+          All</button>
+      </div>
+    </div>
+
+    <!-- Refined Navigation Row (Centered Pill + Large Arrows) -->
+    <div class="max-w-6xl mx-auto px-6 mb-12 flex items-center justify-between">
+      <button id="scroll-left" class="large-nav-btn" aria-label="Scroll Left">&larr;</button>
+
+      <div class="flex items-center">
+        <div class="navigator-pill">
+          <button onclick="setOnlineFilter('all')" class="nav-segment active" id="pill-all">ALL</button>
+          <button onclick="setOnlineFilter('libby')" class="nav-segment" id="pill-libby">ON LIBBY</button>
+          <button onclick="setOnlineFilter('online')" class="nav-segment" id="pill-online">E-RESOURCES</button>
+        </div>
+      </div>
+
+      <button id="scroll-right" class="large-nav-btn" aria-label="Scroll Right">&rarr;</button>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 overflow-hidden">
+      <div id="curated-scroll" class="flex gap-8 overflow-x-auto curated-scroll snap-x pb-8">
+        <div class="text-prussian/50 font-serif italic py-12">Opening the archives...</div>
+      </div>
+    </div>
+  </main>
+
+  <div class="w-full h-px bg-cerulean"></div>
+
+  <!-- SECTION: VIDEO CAROUSEL (id: "videos") -->
+  <section id="videos" class="py-20 bg-offwhite relative">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-end mb-10">
+      <div>
+        <h3 class="text-3xl font-serif text-prussian">Watch A Travel Video</h3>
+        <p class="section-intro">Inspire your next travel read with short videos and archive footage from
+          YouTube.<br>Check back each month for another new selection to browse!</p>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 mb-4 flex items-center justify-between">
+      <button id="video-scroll-left" class="large-nav-btn" aria-label="Scroll Left">&larr;</button>
+      <button id="video-scroll-right" class="large-nav-btn" aria-label="Scroll Right">&rarr;</button>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 relative">
+      <div class="overflow-hidden">
+        <!-- Carousel Container -->
+        <div id="video-scroll-container"
+          class="flex gap-8 overflow-x-auto snap-x snap-mandatory pb-12 pt-4 curated-scroll">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-cerulean"></div>
+
+  <!-- JOIN AN EVENT section (id: "events") -->
+  <section id="events" class="w-full bg-white py-20 border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
+        <div>
+          <h3 class="text-3xl font-serif text-prussian">Join An Event</h3>
+          <p class="section-intro">Find out what events are coming up &ndash; online and at local London libraries.</p>
+        </div>
+      </div>
+
+      <div id="event-filters" class="mb-12 relative max-w-6xl mx-auto px-6">
+        <div
+          class="bg-white border border-gray-100 p-4 rounded-sm flex flex-wrap items-center justify-center gap-4 shadow-sm">
+          <div class="flex items-center gap-2">
+            <span class="text-[9px] uppercase font-bold tracking-[0.2em] text-prussian/40">Filters:</span>
+          </div>
+
+          <!-- Event Type Dropdown -->
+          <div class="relative custom-dropdown" id="dropdown-event-category">
+            <button class="passport-select border-sage-accent" onclick="toggleEventDropdown('category')">
+              <span class="label bg-sage-accent">WHAT:</span>
+              <span class="value" id="current-event-category">All Types</span>
+              <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="passport-dropdown-menu" id="menu-event-category">
+              <div class="dropdown-search-container">
+                <input type="text" placeholder="Search types..." class="dropdown-search"
+                  oninput="onEventDropdownSearch('category', this.value)" onclick="event.stopPropagation()">
+              </div>
+              <div id="category-filters"></div>
+            </div>
+          </div>
+
+          <!-- Event Location Dropdown -->
+          <div class="relative custom-dropdown" id="dropdown-event-location">
+            <button class="passport-select border-ochre-accent" onclick="toggleEventDropdown('location')">
+              <span class="label bg-ochre-accent">WHERE:</span>
+              <span class="value" id="current-event-location">All Locations</span>
+              <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="passport-dropdown-menu" id="menu-event-location">
+              <div class="dropdown-search-container">
+                <input type="text" placeholder="Search locations..." class="dropdown-search"
+                  oninput="onEventDropdownSearch('location', this.value)" onclick="event.stopPropagation()">
+              </div>
+              <div id="location-filters"></div>
+            </div>
+          </div>
+
+          <!-- Event When Dropdown -->
+          <div class="relative custom-dropdown" id="dropdown-event-when">
+            <button class="passport-select border-bronze-accent" onclick="toggleEventDropdown('when')">
+              <span class="label bg-bronze-accent">WHEN:</span>
+              <span class="value" id="current-event-when">All Dates</span>
+              <svg class="w-2.5 h-2.5 opacity-40 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="passport-dropdown-menu" id="menu-event-when">
+              <div id="when-filters"></div>
+            </div>
+          </div>
+
+          <button onclick="clearEventFilters()"
+            class="ml-4 text-[10px] uppercase font-bold tracking-[0.2em] text-prussian/30 hover:text-red-500 transition-colors">Clear
+            Filters</button>
+        </div>
+      </div>
+
+      <div class="bulletin-board">
+        <div class="max-w-6xl mx-auto px-6 relative">
+          <!-- Standardized Navigation Row (NOT Absolute to avoid overlap) -->
+          <div class="flex items-center justify-between mb-4">
+            <button id="event-scroll-left" class="large-nav-btn" aria-label="Scroll Left">&larr;</button>
+            <button id="event-scroll-right" class="large-nav-btn" aria-label="Scroll Right">&rarr;</button>
+          </div>
+
+          <div class="overflow-hidden">
+            <div id="events-grid" class="flex gap-8 overflow-x-auto curated-scroll snap-x pb-4">
+              <div class="text-prussian/30 font-serif italic py-12 text-center w-full col-span-full">Loading the
+                gathering schedule...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-px bg-cerulean"></div>
+
+  <footer id="section-footer" class="bg-prussian text-white py-16 w-full border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-left items-start">
+        <!-- Column 1: Branding & Social -->
+        <div class="flex flex-col gap-8">
+          <div>
+            <h2 class="font-serif text-2xl font-bold mb-3">On The Map</h2>
+            <p class="text-white/70  font-serif text-base leading-relaxed max-w-sm">
+              The Travel Collection of the Londonish Libraries Group. Exploring the world through history,
+              literature, and gathered archives.
+            </p>
+          </div>
+
+          <div class="mt-2">
+            <p class="text-[10px] uppercase tracking-[0.2em] font-bold text-cerulean mb-5">Find Us Elsewhere</p>
+            <div class="flex gap-5 items-center">
+              <!-- Icons simplified -->
+              <span class="text-white/50 hover:text-cerulean transition-colors cursor-pointer" title="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </span>
+              <span class="text-white/50 hover:text-cerulean transition-colors cursor-pointer" title="Threads">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8" />
+                </svg>
+              </span>
+              <span class="text-white/50 hover:text-cerulean transition-colors cursor-pointer" title="TikTok">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Info Links -->
+        <div class="flex flex-col gap-8 md:pl-12 md:border-l border-white/10">
+          <div>
+            <h3 class="text-[10px] font-bold uppercase tracking-[0.2em] text-cerulean mb-6">More Info</h3>
+            <ul class="flex flex-col gap-4 text-sm font-light">
+              <li><a href="#"
+                  class="text-white/60 hover:text-white transition-colors underline decoration-cerulean/20 underline-offset-8 decoration-1 hover:decoration-cerulean">About
+                  Us</a></li>
+              <li><a href="#"
+                  class="text-white/60 hover:text-white transition-colors underline decoration-cerulean/20 underline-offset-8 decoration-1 hover:decoration-cerulean">Terms
+                  & Conditions</a></li>
+              <li><a href="#"
+                  class="text-white/60 hover:text-white transition-colors underline decoration-cerulean/20 underline-offset-8 decoration-1 hover:decoration-cerulean">Privacy
+                  Statement</a></li>
+              <li><a href="#"
+                  class="text-white/60 hover:text-white transition-colors underline decoration-cerulean/20 underline-offset-8 decoration-1 hover:decoration-cerulean">Contact
+                  Us</a></li>
+            </ul>
+          </div>
+          <p class="text-[9px] uppercase font-bold tracking-[0.2em] text-white/30 mt-auto">
+            &copy; 2026 Londonish Libraries Group
+          </p>
+        </div>
+
+        <!-- Column 3: Go All In/2026 Year of Reading icon  -->
+        <div class="flex flex-col items-center md:items-end justify-center md:h-full">
+          <a href="https://goallin.org.uk" target="_blank" rel="noopener noreferrer" class="block">
+            <img src="/o-digital-library-onthemap/assets/goallin-mpgh1OOk.png" alt="Go All In - National Year of Reading 2026"
+              class="h-44 md:h-52 object-contain filter brightness-110">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- SECTION: YOUR LISTS DRAWER (id: "section-lists") -->
+  <div id="lists-overlay" class="lists-drawer-overlay"></div>
+  <aside id="lists-drawer" class="lists-drawer flex flex-col">
+    <div class="p-8 border-b border-gray-100 flex justify-between items-center bg-offwhite">
+      <div>
+        <h3 class="text-xl font-serif text-prussian">Your List</h3>
+        <p class="text-[9px] uppercase tracking-widest text-cerulean font-bold mt-1">Saved items this session</p>
+      </div>
+      <button id="close-lists" class="text-prussian hover:text-cerulean transition-colors p-2 cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div id="lists-content" class="flex-grow overflow-y-auto p-8 flex flex-col gap-6">
+      <div class="text-center opacity-40 py-12 italic font-serif">Checking your passport...</div>
+    </div>
+
+    <div class="p-8 bg-offwhite border-t border-gray-100">
+      <p class="text-[11px] font-sans font-medium text-prussian/60 leading-relaxed text-center italic">
+        You can save items to this list in order to have the links in one place.
+      </p>
+    </div>
+  </aside>
+
+  <!-- Details Modal -->
+  <div id="details-modal"
+    class="fixed inset-0 z-[100] hidden flex items-center justify-center p-6 bg-prussian/40 backdrop-blur-sm">
+    <div
+      class="bg-white w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative border-8 border-white rounded-sm">
+      <button id="close-modal" class="absolute top-4 right-4 text-prussian hover:text-cerulean z-10 transition-colors">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div id="modal-content" class="flex flex-col md:flex-row">
+        <!-- Content injected here -->
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
